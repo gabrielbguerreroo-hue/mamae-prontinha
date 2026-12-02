@@ -304,7 +304,7 @@ footer .disc{max-width:640px;margin:10px auto 0;opacity:.75}
 <div class="sticky"><a class="btn" href="#preco">Quero o kit · R$ 47 <i>→</i></a></div>
 <script>
 // Link do checkout da Hubla: troque CHECKOUT_URL quando o produto estiver criado. Os parâmetros UTM da página são repassados.
-const CHECKOUT_URL = "#preco";
+const CHECKOUT_URL = "https://pay.hub.la/y0kWYhJfzZtRBVMsaaXV";
 document.querySelectorAll('#cta').forEach(a=>{const q=location.search; a.href = CHECKOUT_URL === "#preco" ? "#preco" : CHECKOUT_URL + (q ? (CHECKOUT_URL.includes('?')?'&':'?') + q.slice(1) : '');});
 </script>
 </body>
